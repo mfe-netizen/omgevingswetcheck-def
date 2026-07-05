@@ -1,0 +1,6 @@
+{
+  "name": "Omgevingswet Vergunningcheck",
+  "description": "Controleer direct of jouw bouw- of verbouwactiviteit vergunningvrij is onder de Omgevingswet en krijg professionele hulp bij de aanvraag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
